@@ -1,3 +1,9 @@
+> **Fork for Jellyfin 12.** Upstream ([9p4/jellyfin-plugin-sso](https://github.com/9p4/jellyfin-plugin-sso)) targets
+> Jellyfin 10.11. This branch (`jellyfin-12`) retargets the plugin to `net10.0` and `Jellyfin.Controller` 12.4.0
+> (targetAbi `12.0.0.0`, version 4.1.0.0) with no code changes; everything below still applies.
+> Build an installable zip with `sh scripts/package.sh` (needs the .NET 10 SDK), unzip it into
+> `<jellyfin config>/plugins/SSO Authentication_4.1.0.0/` and restart Jellyfin. License: GPL-3.0, as upstream.
+
 <h1 align="center">Jellyfin SSO Plugin</h1>
 
 <p align="center">
